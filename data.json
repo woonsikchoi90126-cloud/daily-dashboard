@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03 09:45 KST",
+  "updated_at": "2026-12-04 09:05 KST",
   "channels": [
     {
       "key": "gmail",
@@ -9,28 +9,28 @@
       "note": "애드센스·플레이 콘솔 메일은 최근 없음 · 최신 알림 4건",
       "items": [
         {
-          "title": "Suno에서 홀리데이 명곡을 리믹스",
-          "meta": "Suno · 12-03 04:54 · 프로모션",
-          "summary": "Suno 크리스마스 시즌 리믹스 기능 안내 프로모션 메일.",
-          "tag": "프로모션"
+          "title": "XRPUSDT 포지션 청산 통지 (격리마진)",
+          "meta": "Bybit · 12-04 03:20 · 중요",
+          "summary": "XRPUSDT 롱이 청산가 0.8389에 도달해 12-04 03:20(KST) 파산가 0.8347로 정산. 진입가 1.0267, 수량 17.2.",
+          "tag": "중요"
         },
         {
-          "title": "Bitcoin’s recovery checklist",
-          "meta": "Nexo Dispatch · 12-03 02:21 · 뉴스레터",
-          "summary": "Nexo가 보낸 비트코인 회복 체크리스트 뉴스레터.",
-          "tag": "뉴스레터"
-        },
-        {
-          "title": "thomlovesyou 님이 Bless에서 나를 멘션했어요",
-          "meta": "Discord · 12-02 23:50 · 멘션",
-          "summary": "Discord에서 thomlovesyou님이 Bless에서 회원님을 멘션했다는 알림.",
+          "title": "woonsikc4님, 놓친 순간들을 확인해보세요",
+          "meta": "Instagram · 12-03 22:09 · 알림",
+          "summary": "인스타그램이 놓친 순간들을 확인해 보라는 알림 메일을 보냄.",
           "tag": "알림"
         },
         {
-          "title": "친구 추천에 Eun-ji Lee님이 추가되었습니다",
-          "meta": "Facebook · 12-02 12:04 · 친구 추천",
-          "summary": "Facebook 친구 추천 목록에 Eun-ji Lee님이 추가되었다는 알림.",
-          "tag": "소셜"
+          "title": "XRPUSDT 청산 임박 경고",
+          "meta": "Bybit · 12-03 18:37 · 경고",
+          "summary": "12-03 18:37(KST) 마크가 0.8856까지 밀리며 청산가 0.8388에 근접한다는 경고 메일.",
+          "tag": "경고"
+        },
+        {
+          "title": "witheverland님이 새로운 콘텐츠를 공유했습니다",
+          "meta": "Instagram · 12-03 16:25 · 알림",
+          "summary": "에버랜드 공식 인스타그램이 새 콘텐츠를 공유했다는 알림.",
+          "tag": "알림"
         }
       ]
     },
@@ -39,30 +39,30 @@
       "label": "창업 지원금 공고",
       "icon": "📢",
       "color": "amber",
-      "note": "마지막 확인 2026-12-03 · 4개 트랙 모두 공고 대기 중",
+      "note": "마지막 확인 2026-12-04 · 4개 트랙 모두 공고 대기 중",
       "items": [
         {
           "title": "모두의 창업 프로젝트 3기(2027)",
           "meta": "공고 대기 중 · 2기 모집 09-17 마감",
-          "summary": "2기(2차)는 10-20 출범 완료. 미선정자 재도전 멘토링이 10-26~12-14 진행 중이며, 3기 공고는 아직 없음.",
+          "summary": "2기(2차)는 10-20 출범 완료. 미선정자 재도전 멘토링이 10-26~12-14 진행 중이며, 12-04 확인 기준 3기 공고는 아직 없음.",
           "tag": "대기"
         },
         {
           "title": "2027 예비창업패키지",
           "meta": "공고 대기 중 · 2026년 2차 03-26 마감",
-          "summary": "2026년 2차(수정) 모집은 3월에 마감. 2027년 공고 대기 중.",
+          "summary": "2026년 2차(수정) 모집은 3월에 마감. 12-04 확인 기준 2027년 공고는 없음.",
           "tag": "대기"
         },
         {
           "title": "혁신 소상공인 창업지원 (舊 신사업창업사관학교)",
           "meta": "2027 공고 대기 중 · 2026년 1~2월 마감",
-          "summary": "2026년 정규 모집은 1~2월에 마감. 2027년 공고 대기 중.",
+          "summary": "2026년 정규 모집은 1~2월에 마감. 12-04 확인 기준 2027년 공고는 없음.",
           "tag": "대기"
         },
         {
           "title": "경북콘텐츠코리아랩 · 포항TP 1인 창조기업",
           "meta": "신규 모집 대기 중 · 2026년 모집 마감",
-          "summary": "경북콘텐츠코리아랩 2026년 모집(03-18~04-03) 및 포항TP 상·하반기 입주 모집 모두 마감. 2027년 공고·신규 입주 모집 대기.",
+          "summary": "경북콘텐츠코리아랩 2026년 모집(03-18~04-03) 및 포항TP 상·하반기 입주 모집 모두 마감. 12-04 확인 기준 신규 모집은 없음.",
           "tag": "대기"
         }
       ]
@@ -72,11 +72,17 @@
       "label": "GitHub 저장소",
       "icon": "🐙",
       "color": "violet",
-      "note": "woonsikchoi90126-cloud · 공개 저장소 4개",
+      "note": "woonsikchoi90126-cloud · 저장소 6개 (비공개 2)",
       "items": [
         {
+          "title": "woonsik-choi",
+          "meta": "최근 커밋 12-04 00:03 · 비공개(TypeScript)",
+          "summary": "비공개 테스트 준비: 480p 영상, 테스터 10회, PC 붙여넣기, 화면 다듬기 (커밋 773003d).",
+          "tag": "활성"
+        },
+        {
           "title": "daily-dashboard",
-          "meta": "최근 커밋 12-02 11:00 · 커밋 1건",
+          "meta": "최근 커밋 12-03 09:09 · 커밋 2건",
           "summary": "index.html · data.json · manifest.json · icon.png — 이 현황판 저장소. 매일 09:00 data.json 자동 갱신.",
           "url": "https://github.com/woonsikchoi90126-cloud/daily-dashboard",
           "tag": "활성"
@@ -94,13 +100,6 @@
           "summary": "바코드 실행 앱. GitHub Pages로 배포 중이며 최근 커밋은 index.html 수정.",
           "url": "https://github.com/woonsikchoi90126-cloud/barcode-launcher",
           "tag": "활성"
-        },
-        {
-          "title": "subscription-dday",
-          "meta": "최근 커밋 11-25 18:56 · index.html",
-          "summary": "구독 해지 D-Day 알리미. 최근 커밋은 index.html 수정.",
-          "url": "https://github.com/woonsikchoi90126-cloud/subscription-dday",
-          "tag": "활성"
         }
       ]
     },
@@ -109,8 +108,22 @@
       "label": "블로그 (머니체크)",
       "icon": "✍️",
       "color": "emerald",
-      "note": "mymoneycheck.co.kr · 전체 80개 글",
+      "note": "mymoneycheck.co.kr · 전체 82개 글",
       "items": [
+        {
+          "title": "경차 유류세 환급 연 30만 원 — 올해 남은 한도는 12월 31일에 사라진다",
+          "meta": "12-04 08:00 · 지원금·환급",
+          "summary": "경차 유류세 환급(휘발유·경유 250원/L, 연 30만 원)은 2026-12-31까지. 전용 유류구매카드 결제분만 인정되고 남은 한도는 이월되지 않음.",
+          "url": "https://www.mymoneycheck.co.kr/2026/11/blog-post_325.html",
+          "tag": "새 글"
+        },
+        {
+          "title": "카드 해지하면 연회비 돌려받는다 — 남은 기간만큼 일할 계산, 10영업일 안에 환급",
+          "meta": "12-03 19:00 · 카드·할인 혜택",
+          "summary": "카드를 해지하면 남은 기간만큼 연회비를 일할 계산해 돌려받을 수 있고, 환급은 10영업일 안에 처리된다는 내용.",
+          "url": "https://www.mymoneycheck.co.kr/2026/11/blog-post_691.html",
+          "tag": "새 글"
+        },
         {
           "title": "맞벌이 부부 연말정산 몰아주기 — 인적공제는 세율 높은 쪽, 의료비는 급여 적은 쪽",
           "meta": "12-03 08:00 · 세금 쉽게",
@@ -121,22 +134,8 @@
         {
           "title": "통신요금 감면 신청법 — 기초연금 받는 어르신 휴대폰 요금 월 최대 1만 1천 원 할인",
           "meta": "12-02 19:00 · 고정비 절약",
-          "summary": "기초연금 수급자 월 최대 1만 1천 원(청구요금 50%), 기초생활수급자 3만 3,500원 등 대상별 감면액과 신청 방법 정리.",
+          "summary": "기초연금 수급자 월 최대 1만 1,000원(청구요금 50%), 기초생활수급자 3만 3,500원 등 대상별 감면액과 신청 방법 정리.",
           "url": "https://www.mymoneycheck.co.kr/2026/11/blog-post_505.html",
-          "tag": "새 글"
-        },
-        {
-          "title": "건강보험 피부양자 자격 기준 — 연 소득 2,000만 원·재산 5억 4천만 원 넘으면 탈락",
-          "meta": "12-02 08:00 · 생활 돈 관리",
-          "summary": "소득·재산·부양 요건과 연금소득 증가 시 주의점, 탈락 후 조정 신청 방법 정리.",
-          "url": "https://www.mymoneycheck.co.kr/2026/11/blog-post_668.html",
-          "tag": "새 글"
-        },
-        {
-          "title": "2027년 노인일자리 신청 — 12월 24일까지, 역대 최대 118만 개 모집",
-          "meta": "12-01 19:00 · 지원금·환급",
-          "summary": "2027년 노인일자리 참여자 모집 일정과 신청 방법 안내.",
-          "url": "https://www.mymoneycheck.co.kr/2026/11/blog-post_269.html",
           "tag": "새 글"
         }
       ]
