@@ -1,36 +1,36 @@
 {
-  "updated_at": "2026-12-05 09:05 KST",
+  "updated_at": "2026-12-06 09:05 KST",
   "channels": [
     {
       "key": "gmail",
       "label": "Gmail",
       "icon": "✉️",
       "color": "sky",
-      "note": "애드센스·플레이 콘솔 공지 없음 · 12-04 밤 결제·알림 4건",
+      "note": "애드센스·플레이 콘솔 공지 없음 · 12-05 결제·보안·안내 4건 (광고 2건 제외)",
       "items": [
         {
-          "title": "크몽 결제 완료 — 플레이스토어 비공개테스트 20명 5,900원",
-          "meta": "크몽·토스페이먼츠 · 12-04 21:34 · 결제",
-          "summary": "주문 #7778608(결제 주문번호 4550014840928), 상품은 구글 플레이스토어 안드로이드 비공개테스트 20명 중 12명, 결제금액 5,900원, 신한JCB 일시불 승인 29643637. 결제금액은 구매 확정 시점까지 크몽이 보관.",
+          "title": "Link 11월 거래 요약 도착 — Suno·Anthropic·Higgsfield",
+          "meta": "Link · 12-05 10:45 · 요약",
+          "summary": "11월 구독 지출은 Suno(11-10 갱신, ₩16,500), Anthropic(11-21, $22.00), Higgsfield(11-27, $396.00) 세 건. 달러 결제 합계 $418에 원화 16,500원이 더해진 규모.",
           "tag": "결제"
         },
         {
-          "title": "Windsor.ai 체험 종료 임박 — 3일 남음",
-          "meta": "Windsor.ai · 12-04 21:30 · 안내",
-          "summary": "Windsor.ai 무료 체험 기간이 3일 남았다는 구독 안내 메일. 계속 쓰려면 유료 구독 전환 필요.",
+          "title": "Bybit 로그인 알림 — Android 앱에서 접속",
+          "meta": "Bybit · 12-05 21:43 · 보안",
+          "summary": "12-05 12:43(UTC) bybit_app 5.29.0 Android, 접속 국가 Korea로 로그인 기록. 본인 로그인이 아니면 계정 잠금과 구글 2FA·안티피싱 코드 설정을 권고하는 안내.",
+          "tag": "보안"
+        },
+        {
+          "title": "Meta(Instagram) 개인정보처리방침 연례 알림",
+          "meta": "Instagram · 12-05 16:22 · 안내",
+          "summary": "개인정보보호법 제20조의2에 따라 매년 보내는 개인정보처리방침 고지. 수집 데이터와 이용 이유, 다른 회사와 공유되는 데이터, 보호 설정 방법을 안내. 별도로 해야 할 조치는 없음.",
           "tag": "안내"
         },
         {
-          "title": "FASHN 영수증 #2453-4372 — $30.00 결제",
-          "meta": "FASHN LTD(Stripe) · 12-04 21:12 · 영수증",
-          "summary": "FASHN API 400건($0.075/100건) $30.00 결제 완료(12-04). 카드 끝자리 5781. 인보이스·영수증 PDF 2건 첨부.",
-          "tag": "영수증"
-        },
-        {
-          "title": "업비트 DNT·HBD 거래지원 종료 — 12-07 15:00",
-          "meta": "Upbit · 12-04 16:04 · 경고",
-          "summary": "디스트릭트0x(DNT, DNT/BTC 페어)·하이브달러(HBD)가 2026-12-07(월) 15:00 KST 거래지원 종료. 종료 시 미체결 주문은 일괄 취소되고 에어드랍·월렛 업그레이드 등도 지원하지 않음.",
-          "tag": "경고"
+          "title": "에버랜드 인스타그램 새 콘텐츠 공유 알림",
+          "meta": "Instagram · 12-05 17:48 · 소식",
+          "summary": "witheverland님이 새 콘텐츠를 공유했다는 알림. 읽지 않은 상태로 남아 있고 결제나 보안과는 무관한 홍보성 소식.",
+          "tag": "소식"
         }
       ]
     },
@@ -72,34 +72,33 @@
       "label": "GitHub 저장소",
       "icon": "🐙",
       "color": "violet",
-      "note": "woonsikchoi90126-cloud · 저장소 6개 (비공개 2) · noise-log만 빈 저장소",
+      "note": "woonsikchoi90126-cloud · 저장소 6개 (비공개 2) · 12-05 이후 새 커밋 없음",
       "items": [
         {
           "title": "woonsik-choi",
           "meta": "최근 커밋 12-05 03:21 · 비공개(TypeScript)",
-          "summary": "Play 앱 서명 키 지문을 assetlinks.json에 추가(85e991a)하고, 심사자 코드 tester17 반영을 위한 재배포(8f65ce4). 앞서 테스터 1인당 14회로 한도 조정(a68d59f).",
-          "tag": "활성"
+          "summary": "Play 앱 서명 키 지문을 assetlinks.json에 추가(85e991a)하고, 심사자 코드 tester17 반영을 위한 재배포(8f65ce4). 그 뒤 새 커밋은 없음.",
+          "tag": "변동 없음"
         },
         {
           "title": "daily-dashboard",
-          "meta": "최근 커밋 12-04 09:04 · 커밋 3건",
-          "summary": "index.html · data.json · manifest.json · icon.png — 이 현황판 저장소. 매일 09:00 data.json 자동 갱신.",
+          "meta": "이번 갱신 12-06 09:05 · 커밋 5건",
+          "summary": "index.html · data.json · manifest.json · icon.png — 이 현황판 저장소. 매일 09:00 data.json 자동 갱신, 검색 노출은 noindex로 막아 둠.",
           "url": "https://github.com/woonsikchoi90126-cloud/daily-dashboard",
           "tag": "활성"
         },
         {
           "title": "barcode-launcher (QuickPass)",
           "meta": "최근 커밋 11-29 06:08 · index.html",
-          "summary": "바코드 실행 앱. GitHub Pages로 배포 중이며 최근 커밋은 index.html 수정.",
+          "summary": "바코드 실행 앱. GitHub Pages로 배포 중이며 최근 변경은 index.html 수정. 11-29 이후 새 커밋은 없음.",
           "url": "https://github.com/woonsikchoi90126-cloud/barcode-launcher",
-          "tag": "활성"
+          "tag": "변동 없음"
         },
         {
-          "title": "subscription-dday (구독 D-Day)",
-          "meta": "최근 커밋 11-25 18:56 · index.html",
-          "summary": "구독 만료일 관리 앱. 최근 변경은 index.html 수정이며 그 뒤 새 커밋은 없음.",
-          "url": "https://github.com/woonsikchoi90126-cloud/subscription-dday",
-          "tag": "활성"
+          "title": "noise-diary (층간소음 일기)",
+          "meta": "최근 커밋 11-27 03:44 · 비공개(TypeScript)",
+          "summary": "층간소음 기록 앱. 백업 파일 안내 문구, 녹음 시작 진입·설치 가이드·사전예약 링크 작업 후 새 커밋은 없음.",
+          "tag": "변동 없음"
         }
       ]
     },
@@ -108,8 +107,22 @@
       "label": "블로그 (머니체크)",
       "icon": "✍️",
       "color": "emerald",
-      "note": "mymoneycheck.co.kr · 최신 글 4건",
+      "note": "mymoneycheck.co.kr · 12-06 새 글 포함 최신 4건",
       "items": [
+        {
+          "title": "운전면허 갱신 2026 — 생일 기준으로 바뀐 기간, 놓치면 과태료 최대 3만 원",
+          "meta": "12-06 08:00 · 생활 돈 관리",
+          "summary": "2026-01-01부터 갱신 기간이 '갱신 연도 생일 전후 6개월'로 변경. 기존 대상자는 첫 갱신에 한해 종전 기간도 사용 가능. 1종 과태료 3만 원, 기간이 끝나고 1년 지나면 면허 취소.",
+          "url": "https://www.mymoneycheck.co.kr/2026/12/driver-license-renewal-2026.html",
+          "tag": "새 글"
+        },
+        {
+          "title": "국민연금 추납 신청법 — 못 낸 기간 최대 119개월 채우기, 60회 분할 가능",
+          "meta": "12-05 19:00 · 생활 돈 관리",
+          "summary": "납부예외·적용제외·군 복무 기간을 최대 119개월까지 추납 가능. 보험료는 신청 당시 기준소득월액×9.5%×개월 수로 계산하고 최대 60회 분할. 피부양자 탈락 여부는 미리 확인.",
+          "url": "https://www.mymoneycheck.co.kr/2026/12/national-pension-back-payment.html",
+          "tag": "새 글"
+        },
         {
           "title": "자동차 취득세 계산법 — 승용차 7%, 경차는 75만 원까지 감면, 전기차 감면은 연말이 고비",
           "meta": "12-05 08:00 · 세금 쉽게",
@@ -122,20 +135,6 @@
           "meta": "12-04 19:00 · 고정비 절약",
           "summary": "체육시설 회원권은 기간 중 언제든 해지 가능. 소비자분쟁해결기준상 이용한 일수 금액과 총 이용금액의 10% 위약금만 공제하고 환급. 환급금 계산기 포함.",
           "url": "https://www.mymoneycheck.co.kr/2026/11/blog-post_653.html",
-          "tag": "새 글"
-        },
-        {
-          "title": "경차 유류세 환급 연 30만 원 — 올해 남은 한도는 12월 31일에 사라진다",
-          "meta": "12-04 08:00 · 지원금·환급",
-          "summary": "경차 유류세 환급(휘발유·경유 250원/L, 연 30만 원)은 2026-12-31까지. 전용 유류구매카드 결제분만 인정되고 남은 한도는 이월되지 않음.",
-          "url": "https://www.mymoneycheck.co.kr/2026/11/blog-post_325.html",
-          "tag": "새 글"
-        },
-        {
-          "title": "카드 해지하면 연회비 돌려받는다 — 남은 기간만큼 일할 계산, 10영업일 안에 환급",
-          "meta": "12-03 19:00 · 카드·할인 혜택",
-          "summary": "카드를 해지하면 남은 기간만큼 연회비를 일할 계산해 돌려받을 수 있고, 환급은 10영업일 안에 처리된다는 내용.",
-          "url": "https://www.mymoneycheck.co.kr/2026/11/blog-post_691.html",
           "tag": "새 글"
         }
       ]
